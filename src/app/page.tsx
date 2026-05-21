@@ -139,7 +139,7 @@ export default function LandingPage() {
           imageAlt: "panel pro"
         },
         {
-          id: "web", title: "Web Profesional", price: "€997", period: "/ pago único",          features: ["Diseño 100% a medida", "SEO Optimizado", "Hosting incluido", "Mantenimiento 3 meses"],
+          id: "web", title: "Web Profesional", price: "€279", period: "/ pago único (+109€ al mes)",          features: ["Diseño 100% a medida", "SEO Optimizado", "Hosting incluido", "Mantenimiento 3 meses"],
           button: { text: "Contactar", href: "#contact" },
           imageSrc: "http://img.b2bpic.net/free-photo/clock-icon-front-side_187299-39415.jpg",          imageAlt: "hosting y web"
         },
