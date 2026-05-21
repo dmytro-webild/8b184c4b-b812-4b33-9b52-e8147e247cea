@@ -131,17 +131,17 @@ export default function LandingPage() {
         {
           id: "base", title: "Sistema Base", price: "€187", period: "/ mes (+477€ Setup)",          features: ["Chatbot 24/7", "CRM Básico", "Sistema de Recordatorios", "Reportes Mensuales"],
           button: { text: "Contactar", href: "#contact" },
-          imageSrc: "http://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169845.jpg",          imageAlt: "dashboard de sistema"
+          imageSrc: "https://img.freepik.com/free-vector/ai-automation-concept-illustration_114360-15494.jpg",          imageAlt: "Ilustración de sistema base"
         },
         {
           id: "pro", title: "Sistema Pro", price: "€377", period: "/ mes (+527€ Setup)",          features: ["Todo del plan Base", "Meta & Google Ads", "Landing Pages de Venta", "Email Marketing"],
           button: { text: "Solicitar Demo", href: "#contact" },
-          imageAlt: "panel pro"
+          imageSrc: "https://img.freepik.com/free-vector/digital-marketing-strategy-concept-illustration_114360-1378.jpg",          imageAlt: "Ilustración de marketing profesional"
         },
         {
           id: "web", title: "Web Profesional", price: "€279", period: "/ pago único (+109€ al mes)",          features: ["Diseño 100% a medida", "SEO Optimizado", "Hosting incluido", "Mantenimiento 3 meses"],
           button: { text: "Contactar", href: "#contact" },
-          imageSrc: "http://img.b2bpic.net/free-photo/clock-icon-front-side_187299-39415.jpg",          imageAlt: "hosting y web"
+          imageSrc: "https://img.freepik.com/free-vector/web-development-concept-design_114360-1232.jpg",          imageAlt: "Ilustración de desarrollo web"
         },
       ]}
       title="Planes Transparentes"
