@@ -129,17 +129,17 @@ export default function LandingPage() {
       useInvertedBackground={false}
       plans={[
         {
-          id: "base", title: "Sistema Base", price: "€197", period: "/ mes",          features: ["Chatbot 24/7", "CRM Básico", "Sistema de Recordatorios"],
+          id: "base", title: "Sistema Base", price: "€297", period: "/ mes",          features: ["Chatbot 24/7", "CRM Básico", "Sistema de Recordatorios", "Reportes Mensuales"],
           button: { text: "Contactar", href: "#contact" },
           imageSrc: "http://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169845.jpg",          imageAlt: "dashboard de sistema"
         },
         {
-          id: "pro", title: "Sistema Pro", price: "€447", period: "/ mes",          features: ["Todo del plan Base", "Meta & Google Ads", "Landing Pages de Venta"],
+          id: "pro", title: "Sistema Pro", price: "€597", period: "/ mes",          features: ["Todo del plan Base", "Meta & Google Ads", "Landing Pages de Venta", "Email Marketing"],
           button: { text: "Solicitar Demo", href: "#contact" },
           imageAlt: "panel pro"
         },
         {
-          id: "web", title: "Web Profesional", price: "€109", period: "/ mes",          features: ["Diseño 100% a medida", "SEO Optimizado", "Hosting incluido"],
+          id: "web", title: "Web Profesional", price: "€997", period: "/ pago único",          features: ["Diseño 100% a medida", "SEO Optimizado", "Hosting incluido", "Mantenimiento 3 meses"],
           button: { text: "Contactar", href: "#contact" },
           imageSrc: "http://img.b2bpic.net/free-photo/clock-icon-front-side_187299-39415.jpg",          imageAlt: "hosting y web"
         },
