@@ -10,7 +10,7 @@ import HeroCentered from '@/components/sections/hero/HeroCentered';
 import MetricCardThree from '@/components/sections/metrics/MetricCardThree';
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
 import PricingCardNine from '@/components/sections/pricing/PricingCardNine';
-import { CalendarDays, CheckCircle, Clock, Globe, ListChecks, RefreshCw, Settings, Target, TrendingUp, Zap, Star } from "lucide-react";
+import { CalendarDays, CheckCircle, Clock, Globe, ListChecks, RefreshCw, Settings, Target, TrendingUp, Zap } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -129,7 +129,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       plans={[
         {
-          id: "base", title: "Sistema Base", price: "€297", period: "/ mes",          features: ["Chatbot 24/7", "CRM Básico", "Sistema de Recordatorios", "Reportes Mensuales"],
+          id: "base", title: "Sistema Base", price: "€187", period: "/ mes (+477€ Setup)",          features: ["Chatbot 24/7", "CRM Básico", "Sistema de Recordatorios", "Reportes Mensuales"],
           button: { text: "Contactar", href: "#contact" },
           imageSrc: "http://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169845.jpg",          imageAlt: "dashboard de sistema"
         },
