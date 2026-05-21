@@ -10,7 +10,7 @@ import HeroCentered from '@/components/sections/hero/HeroCentered';
 import MetricCardThree from '@/components/sections/metrics/MetricCardThree';
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
 import PricingCardNine from '@/components/sections/pricing/PricingCardNine';
-import { CalendarDays, CheckCircle, Clock, Globe, ListChecks, RefreshCw, Settings, Target, TrendingUp, Zap } from "lucide-react";
+import { CalendarDays, CheckCircle, Clock, Globe, ListChecks, RefreshCw, Settings, Target, TrendingUp, Zap, Star } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -134,7 +134,7 @@ export default function LandingPage() {
           imageSrc: "http://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169845.jpg",          imageAlt: "dashboard de sistema"
         },
         {
-          id: "pro", title: "Sistema Pro", price: "€597", period: "/ mes",          features: ["Todo del plan Base", "Meta & Google Ads", "Landing Pages de Venta", "Email Marketing"],
+          id: "pro", title: "Sistema Pro (Recomendado)", price: "€597", period: "/ mes",          features: ["Todo del plan Base", "Meta & Google Ads", "Landing Pages de Venta", "Email Marketing"],
           button: { text: "Solicitar Demo", href: "#contact" },
           imageAlt: "panel pro"
         },
@@ -145,7 +145,7 @@ export default function LandingPage() {
         },
       ]}
       title="Planes Transparentes"
-      description="Elige la opción que mejor se adapte al crecimiento de tu empresa."
+      description="Elige la opción que mejor se adapte al crecimiento de tu empresa. Nuestro plan Pro es el más elegido por negocios que buscan escalar rápido."
     />
   </div>
 
