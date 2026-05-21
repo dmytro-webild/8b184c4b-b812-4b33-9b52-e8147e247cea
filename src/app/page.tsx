@@ -13,6 +13,8 @@ import PricingCardNine from '@/components/sections/pricing/PricingCardNine';
 import { CalendarDays, CheckCircle, Clock, Globe, ListChecks, RefreshCw, Settings, Target, TrendingUp, Zap } from "lucide-react";
 
 export default function LandingPage() {
+  const email = "info@auxaistudio.com";
+
   return (
     <ThemeProvider
         defaultButtonVariant="elastic-effect"
@@ -36,7 +38,7 @@ export default function LandingPage() {
       ]}
       brandName="AUXAI"
       logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E1u0qZmBrQ7mvoVWL5Xhpsmn1h/uploaded-1779359132943-26c121mn.png"
-      button={{ text: "Solicitar demo", href: "#contact" }}
+      button={{ text: "Solicitar demo", onClick: () => window.location.href = `mailto:${email}` }}
     />
   </div>
 
@@ -51,7 +53,7 @@ export default function LandingPage() {
         { src: "http://img.b2bpic.net/free-photo/financial-program-user-interface-pc-screen-home-office-desk_482257-118861.jpg", alt: "Interfaz de software" },
         { src: "http://img.b2bpic.net/free-photo/financial-software-ui-pc-screen-apartment-office-desk_482257-122945.jpg", alt: "Pantalla de análisis de datos" },
       ]}
-      buttons={[{ text: "Comienza tu Prueba Gratis", href: "#contact" }]}
+      buttons={[{ text: "Comienza tu Prueba Gratis", onClick: () => window.location.href = `mailto:${email}` }]}
       marqueeItems={[
         { type: "text", text: "Eficiencia impulsada por IA" },
         { type: "text", text: "Captación de leads 24/7" },
@@ -130,17 +132,17 @@ export default function LandingPage() {
       plans={[
         {
           id: "base", title: "Sistema Base", price: "€187", period: "/ mes (+477€ Setup)",          features: ["Chatbot 24/7", "CRM Básico", "Sistema de Recordatorios", "Reportes Mensuales"],
-          button: { text: "Contactar", href: "#contact" },
+          button: { text: "Contactar", onClick: () => window.location.href = `mailto:${email}` },
           imageSrc: "https://img.freepik.com/free-vector/ai-automation-concept-illustration_114360-15494.jpg",          imageAlt: "Ilustración de sistema base"
         },
         {
           id: "pro", title: "Sistema Pro", price: "€377", period: "/ mes (+527€ Setup)",          features: ["Todo del plan Base", "Meta & Google Ads", "Landing Pages de Venta", "Email Marketing"],
-          button: { text: "Solicitar Demo", href: "#contact" },
+          button: { text: "Solicitar Demo", onClick: () => window.location.href = `mailto:${email}` },
           imageSrc: "https://img.freepik.com/free-vector/digital-marketing-strategy-concept-illustration_114360-1378.jpg",          imageAlt: "Ilustración de marketing profesional"
         },
         {
           id: "web", title: "Web Profesional", price: "€279", period: "/ pago único (+109€ al mes)",          features: ["Diseño 100% a medida", "SEO Optimizado", "Hosting incluido", "Mantenimiento 3 meses"],
-          button: { text: "Contactar", href: "#contact" },
+          button: { text: "Contactar", onClick: () => window.location.href = `mailto:${email}` },
           imageSrc: "https://img.freepik.com/free-vector/web-development-concept-design_114360-1232.jpg",          imageAlt: "Ilustración de desarrollo web"
         },
       ]}
@@ -175,6 +177,7 @@ export default function LandingPage() {
       description="Dediquemos 30 minutos a analizar cómo la automatización puede transformar tus resultados este mes."
       imageSrc="http://img.b2bpic.net/free-photo/company-workspace-with-nobody-marketing-pie-charts-computer-monitors_482257-83196.jpg"
       mediaAnimation="slide-up"
+      onSubmit={(e) => window.location.href = `mailto:${email}`}
     />
   </div>
 
@@ -185,7 +188,7 @@ export default function LandingPage() {
         { title: "Legal", items: [{ label: "Política de Privacidad", href: "#" }, { label: "Términos y Condiciones", href: "#" }] },
       ]}
       bottomLeftText="© 2025 AUXAI. Todos los derechos reservados."
-      bottomRightText="hola@auxai.es"
+      bottomRightText={email}
     />
   </div>
       </ReactLenis>
