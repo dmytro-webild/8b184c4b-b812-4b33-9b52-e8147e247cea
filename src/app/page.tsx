@@ -31,82 +31,50 @@ export default function LandingPage() {
       <NavbarLayoutFloatingInline
       navItems={[
         {
-          name: "Servicios",
-          id: "services",
-        },
+          name: "Servicios",          id: "services"},
         {
-          name: "Proceso",
-          id: "process",
-        },
+          name: "Proceso",          id: "process"},
         {
-          name: "Precios",
-          id: "pricing",
-        },
+          name: "Precios",          id: "pricing"},
       ]}
       brandName="AUXAI"
+      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E1u0qZmBrQ7mvoVWL5Xhpsmn1h/uploaded-1779359132943-26c121mn.png"
       button={{
-        text: "Solicitar demo",
-        href: "#contact",
-      }}
+        text: "Solicitar demo",        href: "#contact"}}
     />
   </div>
 
   <div id="hero" data-section="hero">
       <HeroCentered
       background={{
-        variant: "sparkles-gradient",
-      }}
+        variant: "sparkles-gradient"}}
       title="Marketing Automation That Actually Works"
       description="Streamline campaigns, nurture leads, and scale revenue without the complexity. AUXAI handles the repetitive work so your team focuses on strategy."
       avatars={[
         {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E1u0qZmBrQ7mvoVWL5Xhpsmn1h/uploaded-1779359132943-26c121mn.png",
-          alt: "AUXAI Logo",
-        },
+          src: "http://img.b2bpic.net/free-photo/ambitious-leader-works-office-infographics-reports-setting-objectives_482257-116840.jpg",          alt: "Leader reviewing analytics"},
         {
-          src: "http://img.b2bpic.net/free-photo/ambitious-leader-works-office-infographics-reports-setting-objectives_482257-116840.jpg",
-          alt: "Leader reviewing analytics",
-        },
+          src: "http://img.b2bpic.net/free-photo/focused-woman-working-with-ai-chatbot-her-desktop-computer_482257-126438.jpg",          alt: "Professional working with AI"},
         {
-          src: "http://img.b2bpic.net/free-photo/focused-woman-working-with-ai-chatbot-her-desktop-computer_482257-126438.jpg",
-          alt: "Professional working with AI",
-        },
+          src: "http://img.b2bpic.net/free-photo/financial-program-user-interface-pc-screen-home-office-desk_482257-118861.jpg",          alt: "Software UI workspace"},
         {
-          src: "http://img.b2bpic.net/free-photo/financial-program-user-interface-pc-screen-home-office-desk_482257-118861.jpg",
-          alt: "Software UI workspace",
-        },
-        {
-          src: "http://img.b2bpic.net/free-photo/financial-software-ui-pc-screen-apartment-office-desk_482257-122945.jpg",
-          alt: "Data analytics screen",
-        },
+          src: "http://img.b2bpic.net/free-photo/financial-software-ui-pc-screen-apartment-office-desk_482257-122945.jpg",          alt: "Data analytics screen"},
       ]}
       buttons={[
         {
-          text: "Start Your Free Trial",
-          href: "#contact",
-        },
+          text: "Start Your Free Trial",          href: "#contact"},
       ]}
       marqueeItems={[
         {
-          type: "text",
-          text: "AI-Powered Efficiency",
-        },
+          type: "text",          text: "AI-Powered Efficiency"},
         {
-          type: "text",
-          text: "24/7 Lead Nurturing",
-        },
+          type: "text",          text: "24/7 Lead Nurturing"},
         {
-          type: "text",
-          text: "Real-time Analytics",
-        },
+          type: "text",          text: "Real-time Analytics"},
         {
-          type: "text",
-          text: "Seamless Integrations",
-        },
+          type: "text",          text: "Seamless Integrations"},
         {
-          type: "text",
-          text: "Revenue Growth",
-        },
+          type: "text",          text: "Revenue Growth"},
       ]}
     />
   </div>
@@ -119,19 +87,13 @@ export default function LandingPage() {
       features={[
         {
           icon: Clock,
-          title: "Missed Opportunities",
-          description: "Queries ignored outside hours go to your competition.",
-        },
+          title: "Missed Opportunities",          description: "Queries ignored outside hours go to your competition."},
         {
           icon: CalendarDays,
-          title: "Lost Bookings",
-          description: "Manual scheduling creates friction in the booking funnel.",
-        },
+          title: "Lost Bookings",          description: "Manual scheduling creates friction in the booking funnel."},
         {
           icon: RefreshCw,
-          title: "Customer Churn",
-          description: "Lack of automated follow-up loses repeat business.",
-        },
+          title: "Customer Churn",          description: "Lack of automated follow-up loses repeat business."},
       ]}
       title="What's costing your business money?"
       description="Identifying operational bottlenecks that hinder growth."
@@ -146,19 +108,13 @@ export default function LandingPage() {
       features={[
         {
           icon: Zap,
-          title: "Marketing Automation",
-          description: "Intelligent lead nurturing and CRM workflows.",
-        },
+          title: "Marketing Automation",          description: "Intelligent lead nurturing and CRM workflows."},
         {
           icon: Target,
-          title: "Lead Capturing",
-          description: "Paid advertising strategies focused on ROI.",
-        },
+          title: "Lead Capturing",          description: "Paid advertising strategies focused on ROI."},
         {
           icon: Globe,
-          title: "Digital Experience",
-          description: "High-conversion web design and maintenance.",
-        },
+          title: "Digital Experience",          description: "High-conversion web design and maintenance."},
       ]}
       title="Automated Marketing Solutions"
       description="Scalable systems built for your business."
@@ -173,19 +129,13 @@ export default function LandingPage() {
       features={[
         {
           icon: ListChecks,
-          title: "Diagnóstico",
-          description: "Audit and strategy development.",
-        },
+          title: "Diagnóstico",          description: "Audit and strategy development."},
         {
           icon: Settings,
-          title: "Implementation",
-          description: "Setup and workflow integration.",
-        },
+          title: "Implementation",          description: "Setup and workflow integration."},
         {
           icon: TrendingUp,
-          title: "Optimization",
-          description: "Ongoing performance refinement.",
-        },
+          title: "Optimization",          description: "Ongoing performance refinement."},
       ]}
       title="Your Setup in 14 Days"
       description="A streamlined process to get you running."
@@ -199,23 +149,14 @@ export default function LandingPage() {
       useInvertedBackground={true}
       metrics={[
         {
-          id: "1",
-          icon: Clock,
-          title: "Response Speed",
-          value: "3x Faster",
-        },
+          id: "1",          icon: Clock,
+          title: "Response Speed",          value: "3x Faster"},
         {
-          id: "2",
-          icon: CheckCircle,
-          title: "Absence Reduction",
-          value: "25%",
-        },
+          id: "2",          icon: CheckCircle,
+          title: "Absence Reduction",          value: "25%"},
         {
-          id: "3",
-          icon: TrendingUp,
-          title: "Lead Quality",
-          value: "Higher ROI",
-        },
+          id: "3",          icon: TrendingUp,
+          title: "Lead Quality",          value: "Higher ROI"},
       ]}
       title="Measurable Results"
       description="Driving business growth through automation."
@@ -229,56 +170,23 @@ export default function LandingPage() {
       useInvertedBackground={false}
       plans={[
         {
-          id: "base",
-          title: "Sistema Base",
-          price: "€197",
-          period: "/ mes",
-          features: [
-            "Chatbot 24/7",
-            "CRM Básico",
-            "Recordatorios",
-          ],
+          id: "base",          title: "Sistema Base",          price: "€197",          period: "/ mes",          features: [
+            "Chatbot 24/7",            "CRM Básico",            "Recordatorios"],
           button: {
-            text: "Contactar",
-            href: "#contact",
-          },
-          imageSrc: "http://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169845.jpg",
-          imageAlt: "tech dashboard dark mode",
-        },
+            text: "Contactar",            href: "#contact"},
+          imageSrc: "http://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169845.jpg",          imageAlt: "tech dashboard dark mode"},
         {
-          id: "pro",
-          title: "Sistema Pro",
-          price: "€447",
-          period: "/ mes",
-          features: [
-            "Todo lo del Base",
-            "Meta & Google Ads",
-            "Landing Pages",
-          ],
+          id: "pro",          title: "Sistema Pro",          price: "€447",          period: "/ mes",          features: [
+            "Todo lo del Base",            "Meta & Google Ads",            "Landing Pages"],
           button: {
-            text: "Solicitar Demo",
-            href: "#contact",
-          },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E1u0qZmBrQ7mvoVWL5Xhpsmn1h/uploaded-1779359132943-26c121mn.png",
-          imageAlt: "tech dashboard dark mode",
-        },
+            text: "Solicitar Demo",            href: "#contact"},
+          imageAlt: "tech dashboard dark mode"},
         {
-          id: "web",
-          title: "Web Profesional",
-          price: "€109",
-          period: "/ mes",
-          features: [
-            "Diseño a medida",
-            "SEO Optimizado",
-            "Hosting",
-          ],
+          id: "web",          title: "Web Profesional",          price: "€109",          period: "/ mes",          features: [
+            "Diseño a medida",            "SEO Optimizado",            "Hosting"],
           button: {
-            text: "Contactar",
-            href: "#contact",
-          },
-          imageSrc: "http://img.b2bpic.net/free-photo/clock-icon-front-side_187299-39415.jpg",
-          imageAlt: "tech dashboard dark mode",
-        },
+            text: "Contactar",            href: "#contact"},
+          imageSrc: "http://img.b2bpic.net/free-photo/clock-icon-front-side_187299-39415.jpg",          imageAlt: "tech dashboard dark mode"},
       ]}
       title="Transparent Pricing"
       description="Choose the best plan for your needs."
@@ -291,20 +199,11 @@ export default function LandingPage() {
       useInvertedBackground={true}
       faqs={[
         {
-          id: "1",
-          title: "¿Qué pasa si el sistema no sabe responder?",
-          content: "Transfiere la conversación a tu equipo.",
-        },
+          id: "1",          title: "¿Qué pasa si el sistema no sabe responder?",          content: "Transfiere la conversación a tu equipo."},
         {
-          id: "2",
-          title: "¿Necesito cambiar mi CRM?",
-          content: "No, se integra con la mayoría.",
-        },
+          id: "2",          title: "¿Necesito cambiar mi CRM?",          content: "No, se integra con la mayoría."},
         {
-          id: "3",
-          title: "¿Qué carga de trabajo requiere?",
-          content: "Menos de 15 minutos al día.",
-        },
+          id: "3",          title: "¿Qué carga de trabajo requiere?",          content: "Menos de 15 minutos al día."},
       ]}
       title="Frequently Asked Questions"
       description="Clear answers to help you get started."
@@ -318,8 +217,7 @@ export default function LandingPage() {
       <ContactSplit
       useInvertedBackground={false}
       background={{
-        variant: "sparkles-gradient",
-      }}
+        variant: "sparkles-gradient"}}
       tag="Contacto"
       title="Agenda tu Demo Gratuita"
       description="En 30 minutos analizaremos tu negocio y cómo podemos ayudarte."
@@ -332,29 +230,19 @@ export default function LandingPage() {
       <FooterSimple
       columns={[
         {
-          title: "Empresa",
-          items: [
+          title: "Empresa",          items: [
             {
-              label: "Sobre AUXAI",
-              href: "#",
-            },
+              label: "Sobre AUXAI",              href: "#"},
             {
-              label: "Servicios",
-              href: "#services",
-            },
+              label: "Servicios",              href: "#services"},
           ],
         },
         {
-          title: "Legal",
-          items: [
+          title: "Legal",          items: [
             {
-              label: "Privacidad",
-              href: "#",
-            },
+              label: "Privacidad",              href: "#"},
             {
-              label: "Términos",
-              href: "#",
-            },
+              label: "Términos",              href: "#"},
           ],
         },
       ]}
